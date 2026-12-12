@@ -18,7 +18,7 @@ runs:
         # pershoot's -dev branch is simonpunk's gki-<android>-<kernel> plus the commits
         # pershoot's KernelSU-Next dev-susfs is built against. Clone it whole: picking
         # the newest two commits off it dropped the third.
-        SUSFS_BRANCH="gki-$ANDROID_VER-$KERNEL_VER"
+        SUSFS_BRANCH="gki-$ANDROID_VER-$KERNEL_VER-dev"
         git clone -q --depth 1 -b "$SUSFS_BRANCH" --single-branch https://gitlab.com/pershoot/susfs4ksu.git
 
         SUSFS_HAVE=$(sed -n -E 's/^#define SUSFS_VERSION "([^"]+)".*/\1/p' susfs4ksu/kernel_patches/include/linux/susfs.h)
